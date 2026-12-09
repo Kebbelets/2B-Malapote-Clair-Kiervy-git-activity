@@ -1,0 +1,121 @@
+
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+    padding: 60px 8%;
+    background: linear-gradient(135deg, #0f172a, #1e1b4b, #312e81);
+    color: #f8fafc;
+}
+
+/* Main Heading */
+h1 {
+    text-align: center;
+    font-size: 38px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+    color: #ffffff;
+    text-shadow: 0 0 20px rgba(129, 140, 248, 0.5);
+}
+
+/* Books Heading */
+h2 {
+    text-align: center;
+    font-size: 23px;
+    color: #a5b4fc;
+    margin: 30px 0;
+    letter-spacing: 3px;
+}
+
+/* Table Container */
+table {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    border-collapse: collapse;
+    overflow: hidden;
+    border-radius: 15px;
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(12px);
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.3);
+}
+
+/* Table Header */
+thead {
+    background: linear-gradient(90deg, #6366f1, #8b5cf6);
+}
+
+th {
+    padding: 20px;
+    text-align: left;
+    font-size: 15px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: white;
+}
+
+/* Table Data */
+td {
+    padding: 18px 20px;
+    font-size: 14px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    color: #e2e8f0;
+}
+
+/* Alternating Rows */
+tbody tr:nth-child(even) {
+    background: rgba(255, 255, 255, 0.05);
+}
+
+tbody tr:nth-child(odd) {
+    background: rgba(255, 255, 255, 0.02);
+}
+
+/* Hover Animation */
+tbody tr {
+    transition: all 0.3s ease;
+}
+
+tbody tr:hover {
+    background: rgba(129, 140, 248, 0.2);
+    transform: scale(1.01);
+    cursor: pointer;
+}
+
+tbody tr:hover td {
+    color: #ffffff;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    body {
+        padding: 35px 15px;
+    }
+
+    h1 {
+        font-size: 27px;
+    }
+
+    h2 {
+        font-size: 19px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    th, td {
+        padding: 12px 8px;
+        font-size: 11px;
+    }
+}
